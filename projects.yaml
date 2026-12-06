@@ -5,8 +5,6 @@ configuration:
   max_description_length: 1000
   min_stars: 0
   min_projectrank: 0
-  generate_install_hints: false
-  require_homepage: false
   require_license: false
   allowed_licenses:
     - all
@@ -86,2158 +84,1745 @@ categories:
       Alternative distributions and variants based on Nix or NixOS
 
 projects:
-  - name: awesome-nix
-    github_id: nix-community/awesome-nix
+  - github_id: nix-community/awesome-nix
     description: >
       A curated list of the best resources in the Nix community.
     category: learning
-  - name: dev-templates
-    github_id: the-nix-way/dev-templates
+  - github_id: the-nix-way/dev-templates
     description: >
       Dev environments for numerous languages based on Nix flakes
     category: learning
-  - name: Nix Notes
-    github_id: noteed/nix-notes
+  - github_id: noteed/nix-notes
     description: >
       A collection of short notes about Nix, each contributing to the same
       virtual machine image.
     category: learning
-  - name: Nix Shorts
-    github_id: alper/nix-shorts
+  - github_id: alper/nix-shorts
     description: >
       A collection of short notes about how to use Nix, updated for Nix Flakes.
     category: learning
-  - name: Nix Templates
-    github_id: jonringer/nix-template
+  - github_id: jonringer/nix-template
     description: >
       Collection of Nix templates for different types of projects.
     category: learning
-  - name: nix-1p
-    github_id: tazjin/nix-1p
+  - github_id: tazjin/nix-1p
     description: >
       A (more or less) one page introduction to Nix, the language.
     category: learning
-  - name: nix-articles
-    github_id: samdroid-apps/nix-articles
+  - github_id: samdroid-apps/nix-articles
     description: >
       Some articles about getting started with Nix programming & configuration.
     category: learning
-  - name: nix-flake-dev-environments
-    github_id: the-nix-way/nix-flake-dev-environments
+  - github_id: the-nix-way/nix-flake-dev-environments
     description: >
       Nix flake examples for real-world development environments
     category: learning
-  - name: nix-lowlevel-experiments
-    github_id: svanderburg/nix-lowlevel-experiments
+  - github_id: svanderburg/nix-lowlevel-experiments
     description: >
       Exploring low-level Nix, NixOS and system concepts
     category: learning
-  - name: nix-pills
-    github_id: NixOS/nix-pills
+  - github_id: NixOS/nix-pills
     description: >
       Guided introduction to Nix fundamentals from basic concepts to advanced
       use cases.
     category: learning
-  - name: nix.dev
-    github_id: NixOS/nix.dev
+  - github_id: NixOS/nix.dev
     description: >
       Official documentation for getting things done with Nix.
     category: learning
-  - name: NixOS & Flakes Book
-    github_id: ryan4yin/nixos-and-flakes-book
+  - github_id: ryan4yin/nixos-and-flakes-book
     description: >
       An unofficial and opinionated NixOS & Flakes book for beginners.
     category: learning
-  - name: NixOS Guide
-    github_id: mikeroyal/NixOS-Guide
+  - github_id: mikeroyal/NixOS-Guide
     description: >
       NixOS Guide. Learn all about the immutable Nix Operating System and the
       declarative Nix Expression Language.
     category: learning
-  - name: nixos-in-production
-    github_id: Gabriella439/nixos-in-production
+  - github_id: Gabriella439/nixos-in-production
     description: >
       Source files for the book "NixOS in Production", a practical guide for
       using NixOS in professional environments.
     category: learning
-  - name: RFCs
-    github_id: NixOS/rfcs
+  - github_id: NixOS/rfcs
     description: >
       The Nix community RFCs.
     category: learning
-  - name: Zero to Nix
-    github_id: DeterminateSystems/zero-to-nix
+  - github_id: DeterminateSystems/zero-to-nix
     description: >
       A beginner's guide to Nix, providing step-by-step tutorials and
       explanations.
     category: learning
-  - name: donovanglover/nix-config
-    github_id: donovanglover/nix-config
+  - github_id: donovanglover/nix-config
     description: >
       NixOS configuration with Nix Flakes, Home Manager, Stylix, and Hyprland.
     category: nix-configurations
-  - name: dustinlyons/nixos-config
-    github_id: dustinlyons/nixos-config
+  - github_id: dustinlyons/nixos-config
     description: >
       General purpose Nix configuration for macOS / NixOS (with starter
       templates)
     category: nix-configurations
-  - name: hlissner/dotfiles
-    github_id: hlissner/dotfiles
+  - github_id: hlissner/dotfiles
     description: >
       A comprehensive NixOS configuration example with detailed module
       structure.
     category: nix-configurations
-  - name: juspay/nixos-unified-template
-    github_id: juspay/nixos-unified-template
+  - github_id: juspay/nixos-unified-template
     description: >
       A ready-made Nix configuration to manage either your Home environment or
       whole NixOS systems.
     category: nix-configurations
-  - name: kclejeune/system
-    github_id: kclejeune/system
+  - github_id: kclejeune/system
     description: >
       Declarative system configurations using nixOS, nix-darwin, and
       home-manager.
     category: nix-configurations
-  - name: Misterio77/nix-starter-configs
-    github_id: Misterio77/nix-starter-configs
+  - github_id: Misterio77/nix-starter-configs
     description: >
       A few simple Nix Flake templates for getting started with NixOS +
       home-manager.
     category: nix-configurations
-  - name: nixbuntu-samples
-    github_id: lheckemann/nixbuntu-samples
+  - github_id: lheckemann/nixbuntu-samples
     description: >
       Sample configurations for NixOS.
     category: nix-configurations
-  - name: NobbZ/nixos-config
-    github_id: NobbZ/nixos-config
+  - github_id: NobbZ/nixos-config
     description: >
       An example of NixOS system configuration with home-manager integration.
     category: nix-configurations
-  - name: mitchellh/nixos-config
-    github_id: mitchellh/nixos-config
+  - github_id: mitchellh/nixos-config
     description: >
       NixOS system configurations for a development environment, primarily
       running in a VM on macOS with VMware Fusion.
     category: nix-configurations
-  - name: ryan4yin/nix-config
-    github_id: ryan4yin/nix-config
+  - github_id: ryan4yin/nix-config
     description: >
       Nix config for both desktops(NixOS+macOS) and homelab servers(NixOS).
     category: nix-configurations
-  - name: Home Manager Option Search
-    github_id: mipmip/home-manager-option-search
+  - github_id: mipmip/home-manager-option-search
     description: >
       Search through all 2000+ Home Manager options and read how to use them.
     category: discovery
-  - name: lf-doc
-    github_id: lf-/nix-doc
+  - github_id: lf-/nix-doc
     description: >
       An interactive Nix documentation tool providing CLI for function search.
     category: discovery
-  - name: Nix Package Versions
-    github_id: lazamar/nix-package-versions
+  - github_id: lazamar/nix-package-versions
     description: >
       Find all versions of a package that were available in a channel and the
       revision you can download it from.
     category: discovery
-  - name: nix-search-cli
-    github_id: peterldowns/nix-search-cli
+  - github_id: peterldowns/nix-search-cli
     description: >
       CLI for searching packages on search.nixos.org.
     category: discovery
-  - name: nix-search-tv
-    github_id: 3timeslazy/nix-search-tv
+  - github_id: 3timeslazy/nix-search-tv
     description: >
       CLI fuzzy finder for packages and options from Nixpkgs, Home Manager, and
       more.
     category: discovery
-  - name: NixOS Search
-    github_id: NixOS/nixos-search
+  - github_id: NixOS/nixos-search
     description: >
       Search NixOS packages and options.
     category: discovery
-  - name: nixpkgs
-    github_id: NixOS/nixpkgs
+  - github_id: NixOS/nixpkgs
     description: >
       Nix Packages collection & NixOS.
     category: discovery
-  - name: noogle
-    github_id: nix-community/noogle
+  - github_id: nix-community/noogle
     description: >
       Nix function exploring.
     category: discovery
-  - name: NüschtOS Search
-    github_id: NuschtOS/search
+  - github_id: NuschtOS/search
     description: >
       Simple and fast static-page NixOS option search.
     category: discovery
-  - name: optnix
-    github_id: water-sucks/optnix
+  - github_id: water-sucks/optnix
     description: >
       A fast, terminal-based options searcher for Nix module systems.
     category: discovery
-  - name: rippkgs
-    github_id: replit/rippkgs
+  - github_id: replit/rippkgs
     description: >
       A CLI for indexing and searching packages in Nix expressions
     category: discovery
-  - name: nix-installer
-    github_id: DeterminateSystems/nix-installer
+  - github_id: DeterminateSystems/nix-installer
     description: >
       Opinionated alternative to the official Nix install scripts.
     category: installation-media
-  - name: nix-installer-scripts
-    github_id: dnkmmr69420/nix-installer-scripts
+  - github_id: dnkmmr69420/nix-installer-scripts
     description: >
       Runs the official installer but does some tweaking as well such as adding
       fcontext for selinux and installing nix outside of the default profile so
       you don't accidently uninstall it.
     category: installation-media
-  - name: nix-netboot-serve
-    github_id: DeterminateSystems/nix-netboot-serve
+  - github_id: DeterminateSystems/nix-netboot-serve
     description: >
       Make any NixOS system netbootable with 10s cycle times.
     category: installation-media
-  - name: nix-openwrt-imagebuilder
-    github_id: astro/nix-openwrt-imagebuilder
+  - github_id: astro/nix-openwrt-imagebuilder
     description: >
       Build OpenWRT images in Nix derivations.
     category: installation-media
-  - name: nix-portable
-    github_id: DavHau/nix-portable
+  - github_id: DavHau/nix-portable
     description: >
       Nix - Static, Permissionless, Installation-free, Pre-configured.
     category: installation-media
-  - name: nixos-anywhere
-    github_id: nix-community/nixos-anywhere
+  - github_id: nix-community/nixos-anywhere
     description: >
       Install NixOS everywhere via SSH.
     category: installation-media
-  - name: nixos-apple-silicon
-    github_id: nix-community/nixos-apple-silicon
+  - github_id: nix-community/nixos-apple-silicon
     description: >
       Resources to install NixOS bare metal on Apple Silicon Macs.
     category: installation-media
-  - name: nixos-docker-sd-image-builder
-    github_id: Robertof/nixos-docker-sd-image-builder
+  - github_id: Robertof/nixos-docker-sd-image-builder
     description: >
       Build custom SD images of NixOS for your Raspberry Pi (or any other
       supported AArch64 device) in 5-20 minutes.
     category: installation-media
-  - name: nixos-generators
-    github_id: nix-community/nixos-generators
+  - github_id: nix-community/nixos-generators
     description: >
       Take a NixOS config and build multiple different images types including
       VirtualBox VMs, Azure images, and installation ISOs.
     category: installation-media
-  - name: nixos-images
-    github_id: nix-community/nixos-images
+  - github_id: nix-community/nixos-images
     description: >
       Automatically build (netboot) images for NixOS.
     category: installation-media
-  - name: nixos-infect
-    github_id: elitak/nixos-infect
+  - github_id: elitak/nixos-infect
     description: >
       Replace a running non-NixOS Linux host with NixOS.
     category: installation-media
-  - name: nixos-up
-    github_id: samuela/nixos-up
+  - github_id: samuela/nixos-up
     description: >
       Super easy NixOS installer that can be used from the installation ISO.
     category: installation-media
-  - name: nixsa
-    github_id: noamraph/nixsa
+  - github_id: noamraph/nixsa
     description: >
       A Nix Standalone Environment.
     category: installation-media
-  - name: raspberry-pi-nix
-    github_id: nix-community/raspberry-pi-nix
+  - github_id: nix-community/raspberry-pi-nix
     description: >
       NixOS modules to aid in configuring NixOS for Raspberry PI products.
     category: installation-media
-  - name: flake-checker-action
-    github_id: DeterminateSystems/flake-checker-action
+  - github_id: DeterminateSystems/flake-checker-action
     description: >
       A GitHub Action that performs health checks for your Nix flake.lock files.
     category: github-actions
-  - name: install-nix-action
-    github_id: cachix/install-nix-action
+  - github_id: cachix/install-nix-action
     description: >
       Installs Nix on GitHub Actions for the supported platforms: Linux and
       macOS.
     category: github-actions
-  - name: magic-nix-cache-action
-    github_id: DeterminateSystems/magic-nix-cache-action
+  - github_id: DeterminateSystems/magic-nix-cache-action
     description: >
       Save 30-50%+ of CI time without any effort or cost. Use Magic Nix Cache, a
       totally free and zero-configuration binary cache for Nix on GitHub
       Actions.
     category: github-actions
-  - name: nothing-but-nix
-    github_id: wimpysworld/nothing-but-nix
+  - github_id: wimpysworld/nothing-but-nix
     description: >
       Create a 130GB Nix store in GitHub runners by ruthlessly purging
       unnecessary software and configuring BTRFS RAID-0 for /nix.
     category: github-actions
-  - name: nix-installer-action
-    github_id: DeterminateSystems/nix-installer-action
+  - github_id: DeterminateSystems/nix-installer-action
     description: >
       The fast, friendly, and reliable GitHub Action to install Nix with Flakes.
     category: github-actions
-  - name: update-flake-lock
-    github_id: DeterminateSystems/update-flake-lock
+  - github_id: DeterminateSystems/update-flake-lock
     description: >
       This is a GitHub Action that updates the flake.lock file for your Nix
       flake whenever it is run.
     category: github-actions
-  - name: bento
-    github_id: rapenne-s/bento
+  - github_id: rapenne-s/bento
     description: >
       A KISS deployment tool to keep your NixOS fleet (servers & workstations)
       up to date.
     category: deployment-tools
-  - name: clonix
-    github_id: tulilirockz/clonix
+  - github_id: tulilirockz/clonix
     description: >
       Declaratively manage rsync deployments in NixOS/Home-manager.
     category: deployment-tools
-  - name: Colmena
-    github_id: zhaofengli/colmena
+  - github_id: zhaofengli/colmena
     description: >
       A simple, stateless NixOS deployment tool modeled after NixOps and morph.
     category: deployment-tools
-  - name: comin
-    github_id: nlewo/comin
+  - github_id: nlewo/comin
     description: >
       A deployment tool to continuously pull from Git repositories.
     category: deployment-tools
-  - name: deploy-rs
-    github_id: serokell/deploy-rs
+  - github_id: serokell/deploy-rs
     description: >
       A simple multi-profile Nix-flake deploy tool.
     category: deployment-tools
-  - name: krops
-    github_id: krebs/krops
+  - github_id: krebs/krops
     description: >
       A tool for deploying NixOS systems from Nix expressions.
     category: deployment-tools
-  - name: KubeNix
-    github_id: hall/kubenix
+  - github_id: hall/kubenix
     description: >
       A Kubernetes resource builder using Nix.
     category: deployment-tools
-  - name: KuberNix
-    github_id: saschagrunert/kubernix
+  - github_id: saschagrunert/kubernix
     description: >
       Single-dependency Kubernetes clusters via Nix packages.
     category: deployment-tools
-  - name: lollypops
-    github_id: pinpox/lollypops
+  - github_id: pinpox/lollypops
     description: >
       Lollypop Operations - NixOS Deployment Tool.
     category: deployment-tools
-  - name: morph
-    github_id: DBCDK/morph
+  - github_id: DBCDK/morph
     description: >
       A tool for managing existing NixOS hosts.
     category: deployment-tools
-  - name: nix2container
-    github_id: nlewo/nix2container
+  - github_id: nlewo/nix2container
     description: >
       An archive-less dockerTools.buildImage implementation
     category: deployment-tools
-  - name: nixcloud-webservices
-    github_id: nixcloud/nixcloud-webservices
+  - github_id: nixcloud/nixcloud-webservices
     description: >
       This nixpkgs extension, called nixcloud-webservices, focuses on ease of
       deployment of web-related technologies.
     category: deployment-tools
-  - name: Nixery
-    github_id: tazjin/nixery
+  - github_id: tazjin/nixery
     description: >
       A Docker-compatible container registry which builds images ad-hoc via Nix.
     category: deployment-tools
-  - name: Nixinate
-    github_id: MatthewCroughan/nixinate
+  - github_id: MatthewCroughan/nixinate
     description: >
       A Nix flake library to provide app outputs for managing existing NixOS
       hosts over SSH.
     category: deployment-tools
-  - name: Nixlets
-    gitlab_id: TECHNOFAB/nixlets
+  - github_id: TECHNOFAB11/Nixlets
     description: >
       Like Helm but using only Nix, uses Kubenix under the hood.
     category: deployment-tools
-  - name: NixOps
-    github_id: NixOS/nixops
+  - github_id: NixOS/nixops
     description: >
       The official Nix deployment tool, compatible with AWS, Hetzner, and more.
     category: deployment-tools
-  - name: NixOps4
-    github_id: nixops4/nixops4
+  - github_id: nixops4/nixops4
     description: >
       Deploy with Nix and manage resources declaratively.
     category: deployment-tools
-  - name: nixus
-    github_id: infinisil/nixus
+  - github_id: infinisil/nixus
     description: >
       Experimental deployment tool supporting multi-host abstractions
     category: deployment-tools
-  - name: pushnix
-    github_id: arnarg/pushnix
+  - github_id: arnarg/pushnix
     description: >
       Simple cli utility that pushes NixOS configuration and triggers a rebuild
       using ssh.
     category: deployment-tools
-  - name: terraform-nixos
-    github_id: nix-community/terraform-nixos
+  - github_id: nix-community/terraform-nixos
     description: >
       A set of Terraform modules designed to deploy NixOS.
     category: deployment-tools
-  - name: terranix
-    github_id: terranix/terranix
+  - github_id: terranix/terranix
     description: >
       Use Nix and the NixOS module system to write your Terraform code.
     category: deployment-tools
-  - name: amis
-    github_id: NixOS/amis
+  - github_id: NixOS/amis
     description: >
       Home for NixOS AMI automation.
     category: devops
-  - name: equinix-metal-builders
-    github_id: NixOS/equinix-metal-builders
+  - github_id: NixOS/equinix-metal-builders
     description: >
       iPXE image for Nix builders on Equinix Metal's Spot market.
     category: devops
-  - name: flux
-    github_id: IogaMaster/flux
+  - github_id: IogaMaster/flux
     description: >
       Create and deploy game servers with nix.
     category: devops
-  - name: krewfile
-    github_id: brumhard/krewfile
+  - github_id: brumhard/krewfile
     description: >
       Declarative krew plugin management.
     category: devops
-  - name: lila
-    github_id: JulienMalka/lila
+  - github_id: JulienMalka/lila
     description: >
       Nix hash collection software, to aggregate build reports from several
       builders
     category: devops
-  - name: Makes
-    github_id: fluidattacks/makes
+  - github_id: fluidattacks/makes
     description: >
       A Nix-based CI/CD pipeline framework for building, testing, and releasing
       projects in any language, from anywhere.
     category: devops
-  - name: nix-otel
-    github_id: lf-/nix-otel
+  - github_id: lf-/nix-otel
     description: >
       Nix OpenTelemetry sender plugin.
     category: devops
-  - name: nixidy
-    github_id: arnarg/nixidy
+  - github_id: arnarg/nixidy
     description: >
       Kubernetes GitOps with Nix and Argo CD.
     category: devops
-  - name: process-compose-flake
-    github_id: Platonic-Systems/process-compose-flake
+  - github_id: Platonic-Systems/process-compose-flake
     description: >
       A flake-parts module to spin up processes for development by leveraging
       process-compose.
     category: devops
-  - name: Standard
-    github_id: divnix/std
+  - github_id: divnix/std
     description: >
       An opinionated Nix Flakes framework to keep Nix code in large projects
       organized, accompanied by a friendly CLI/TUI optized for DevOps scenarios.
     category: devops
-  - name: typhon
-    github_id: typhon-ci/typhon
+  - github_id: typhon-ci/typhon
     description: >
       Nix-based continuous integration.
     category: devops
-  - name: appvm
-    github_id: jollheef/appvm
+  - github_id: jollheef/appvm
     description: >
       Nix-based app VMs
     category: virtualisation
-  - name: buildkit-nix
-    github_id: reproducible-containers/buildkit-nix
+  - github_id: reproducible-containers/buildkit-nix
     description: >
       Nix derivations as Dockerfiles.
     category: virtualisation
-  - name: extra-container
-    github_id: erikarvstedt/extra-container
+  - github_id: erikarvstedt/extra-container
     description: >
       Run declarative NixOS containers from the command line.
     category: virtualisation
-  - name: microvm
-    github_id: astro/microvm.nix
+  - github_id: astro/microvm.nix
     description: >
       NixOS-based MicroVMs.
     category: virtualisation
-  - name: nix-snapshotter
-    github_id: pdtpartners/nix-snapshotter
+  - github_id: pdtpartners/nix-snapshotter
     description: >
       Brings native understanding of Nix packages to containerd.
     category: virtualisation
-  - name: nixos-shell
-    github_id: Mic92/nixos-shell
+  - github_id: Mic92/nixos-shell
     description: >
       Simple headless VM configuration using Nix (similar to Vagrant).
     category: virtualisation
-  - name: NixVirt
-    github_id: AshleyYakeley/NixVirt
+  - github_id: AshleyYakeley/NixVirt
     description: >
       LibVirt domain management for Nix.
     category: virtualisation
-  - name: proxmox-nixos
-    github_id: SaumonNet/proxmox-nixos
+  - github_id: SaumonNet/proxmox-nixos
     description: >
       The Proxmox Hypervisor, on NixOS.
     category: virtualisation
-  - name: alejandra
-    github_id: kamadorueda/alejandra
+  - github_id: kamadorueda/alejandra
     description: >
       An opinionated Nix code formatter optimized for speed and consistency.
     category: command-line-tools
-  - name: angrr
-    github_id: linyinfeng/angrr
+  - github_id: linyinfeng/angrr
     description: >
       Auto Nix GC Roots Retention. This tool simply deletes auto GC roots based
       on the modified time of their symbolic link target.
     category: command-line-tools
-  - name: comma
-    github_id: nix-community/comma
+  - github_id: nix-community/comma
     description: >
       Quickly run any binary; wraps together `nix run` and `nix-index`.
     category: command-line-tools
-  - name: deadnix
-    github_id: astro/deadnix
+  - github_id: astro/deadnix
     description: >
       Scan Nix files for dead code.
     category: command-line-tools
-  - name: dix
-    github_id: bloxx12/dix
+  - github_id: bloxx12/dix
     description: >
       A blazingly fast tool to diff Nix related things.
     category: command-line-tools
-  - name: drv-parts
-    github_id: DavHau/drv-parts
+  - github_id: DavHau/drv-parts
     description: >
       Composable derivations for Nix with a focus on simplicity.
     category: command-line-tools
-  - name: dwarffs
-    github_id: edolstra/dwarffs
+  - github_id: edolstra/dwarffs
     description: >
       A FUSE filesystem that allows tools like gdb to look up debug info files
       via HTTP.
     category: command-line-tools
-  - name: eris
-    github_id: thoughtpolice/eris
+  - github_id: thoughtpolice/eris
     description: >
       Serve your /nix/store directory over the internet
     category: command-line-tools
-  - name: fast-flake-update
-    github_id: Mic92/fast-flake-update
+  - github_id: Mic92/fast-flake-update
     description: >
       Update flake.lock with the latest commit of a local checkout.
     category: command-line-tools
-  - name: flake-checker
-    github_id: DeterminateSystems/flake-checker
+  - github_id: DeterminateSystems/flake-checker
     description: >
       Health checks for your Nix flakes
     category: command-line-tools
-  - name: get-flake
-    github_id: ursi/get-flake
+  - github_id: ursi/get-flake
     description: >
       builtins.getFlake without the restrictions
     category: command-line-tools
-  - name: grep-nixos-cache
-    github_id: delroth/grep-nixos-cache
+  - github_id: delroth/grep-nixos-cache
     description: >
       Finds strings in a large list of cached NixOS store paths.
     category: command-line-tools
-  - name: hydra-check
-    github_id: nix-community/hydra-check
+  - github_id: nix-community/hydra-check
     description: >
       Check hydra for the build status of a package.
     category: command-line-tools
-  - name: hydra-cli
-    github_id: nlewo/hydra-cli
+  - github_id: nlewo/hydra-cli
     description: >
       A client for the Hydra Nix CI
     category: command-line-tools
-  - name: lix
-    github_id: lix-project/lix
+  - github_id: lix-project/lix
     description: >
       A modern, delicious implementation of the Nix package manager, focused on
       correctness, usability, and growth.
     category: command-line-tools
-  - name: lon
-    github_id: nikstur/lon
+  - github_id: nikstur/lon
     description: >
       Lock & update Nix dependencies.
     category: command-line-tools
-  - name: madness
-    github_id: antithesishq/madness
+  - github_id: antithesishq/madness
     description: >
       Madness enables you to easily run the same binary on NixOS and non-NixOS
       systems
     category: command-line-tools
-  - name: manix
-    github_id: mlvzk/manix
+  - github_id: mlvzk/manix
     description: >
       Find configuration options and function documentation for Nixpkgs, NixOS,
       and Home Manager.
     category: command-line-tools
-  - name: netproxrc
-    github_id: timbertson/netproxrc
+  - github_id: timbertson/netproxrc
     description: >
       netrc-enabled https proxy for nix.
     category: command-line-tools
-  - name: nh
-    github_id: nix-community/nh
+  - github_id: nix-community/nh
     description: >
       Better output for `nix`, `nixos-rebuild`, `home-manager` and nix-darwin
       CLI leveraging `dix` and `nix-output-monitor`.
     category: command-line-tools
-  - name: nix-alien
-    github_id: thiagokokada/nix-alien
+  - github_id: thiagokokada/nix-alien
     description: >
       Run unpatched binaries on Nix/NixOS easily.
     category: command-line-tools
-  - name: nix-appimage
-    github_id: ralismark/nix-appimage
+  - github_id: ralismark/nix-appimage
     description: >
       Convert a nixos derivation into a self-contained binary.
     category: command-line-tools
-  - name: nix-auto-follow
-    github_id: fzakaria/nix-auto-follow
+  - github_id: fzakaria/nix-auto-follow
     description: >
       A script to achieve automatically following all flake inputs for Nix.
     category: command-line-tools
-  - name: nix-bundle
-    github_id: nix-community/nix-bundle
+  - github_id: nix-community/nix-bundle
     description: >
       Bundle Nix derivations to run anywhere.
     category: command-line-tools
-  - name: nix-diff
-    github_id: Gabriella439/nix-diff
+  - github_id: Gabriella439/nix-diff
     description: >
       A tool to explain why two Nix derivations differ.
     category: command-line-tools
-  - name: nix-difflog
-    github_id: Artturin/nix-difflog
+  - github_id: Artturin/nix-difflog
     description: >
       Diff nix build logs with less clutter
     category: command-line-tools
-  - name: nix-dissector
-    github_id: picnoir/nix-dissector
+  - github_id: picnoir/nix-dissector
     description: >
       Wireshark dissector for the Nix daemon protocol.
     category: command-line-tools
-  - name: nix-du
-    github_id: symphorien/nix-du
+  - github_id: symphorien/nix-du
     description: >
       Visualise which gc-roots to delete to free some space in your Nix store.
     category: command-line-tools
-  - name: nix-eval-jobs
-    github_id: nix-community/nix-eval-jobs
+  - github_id: nix-community/nix-eval-jobs
     description: >
       Parallel nix evaluator with a streamable json output.
     category: command-line-tools
-  - name: nix-forall
-    github_id: o-santi/nix-forall
+  - github_id: o-santi/nix-forall
     description: >
       Nix bindings for all languages
     category: command-line-tools
-  - name: nix-forecast
-    github_id: getchoo/nix-forecast
+  - github_id: getchoo/nix-forecast
     description: >
       Check the forecast for today's Nix builds
     category: command-line-tools
-  - name: nix-index
-    github_id: nix-community/nix-index
+  - github_id: nix-community/nix-index
     description: >
       Quickly locate Nix packages with specific files.
     category: command-line-tools
-  - name: nix-index-database
-    github_id: nix-community/nix-index-database
+  - github_id: nix-community/nix-index-database
     description: >
       Weekly updated nix-index database.
     category: command-line-tools
-  - name: nix-init
-    github_id: nix-community/nix-init
+  - github_id: nix-community/nix-init
     description: >
       Generate Nix packages from URLs with hash prefetching, dependency
       inference, license detection, and more.
     category: command-line-tools
-  - name: nix-inspect
-    github_id: bluskript/nix-inspect
+  - github_id: bluskript/nix-inspect
     description: >
       Interactive tui for inspecting nix configs
     category: command-line-tools
-  - name: nix-melt
-    github_id: nix-community/nix-melt
+  - github_id: nix-community/nix-melt
     description: >
       A ranger-like flake.
     category: command-line-tools
-  - name: nix-output-monitor
-    github_id: maralorn/nix-output-monitor
+  - github_id: maralorn/nix-output-monitor
     description: >
       A tool to produce useful graphs and statistics when building derivations.
     category: command-line-tools
-  - name: nix-patcher
-    github_id: katrinafyi/nix-patcher
+  - github_id: katrinafyi/nix-patcher
     description: >
       a tool for patching Nix flake inputs, declaratively.
     category: command-line-tools
-  - name: nix-prefetch
-    github_id: msteen/nix-prefetch
+  - github_id: msteen/nix-prefetch
     description: >
       A universal tool for updating source checksums.
     category: command-line-tools
-  - name: nix-remarkable
-    github_id: pl-semiotics/nix-remarkable
+  - github_id: pl-semiotics/nix-remarkable
     description: >
       Nix expressions for tools for the reMarkable tablet.
     category: command-line-tools
-  - name: nix-system-graphics
-    github_id: soupglasses/nix-system-graphics
+  - github_id: soupglasses/nix-system-graphics
     description: >
       Run graphics accelerated programs built with Nix on any Linux
       distribution.
     category: command-line-tools
-  - name: nix-tree
-    github_id: utdemir/nix-tree
+  - github_id: utdemir/nix-tree
     description: >
       Interactively browse the dependency graph of Nix derivations.
     category: command-line-tools
-  - name: nix-uri
-    github_id: a-kenji/nix-uri
+  - github_id: a-kenji/nix-uri
     description: >
       Parse the nix-uri scheme
     category: command-line-tools
-  - name: nix-visualize
-    github_id: craigmbooth/nix-visualize
+  - github_id: craigmbooth/nix-visualize
     description: >
       Uses the Nix package manager to visualize the dependencies of a given
       package.
     category: command-line-tools
-  - name: nix-weather
-    github_id: cafkafk/nix-weather
+  - github_id: cafkafk/nix-weather
     description: >
       Check Cache Availablility of NixOS Configurations.
     category: command-line-tools
-  - name: nix-wtf-depends
-    github_id: Lassulus/nix-wtf-depends
+  - github_id: Lassulus/nix-wtf-depends
     description: >
       nix why-depends for dummies or lazy people.
     category: command-line-tools
-  - name: nix-your-shell
-    github_id: MercuryTechnologies/nix-your-shell
+  - github_id: MercuryTechnologies/nix-your-shell
     description: >
       A nix and nix-shell wrapper for shells other than bash.
     category: command-line-tools
-  - name: nixfmt
-    github_id: NixOS/nixfmt
+  - github_id: NixOS/nixfmt
     description: >
       A formatter for Nix code, intended to easily apply a uniform style.
     category: command-line-tools
-  - name: nixos-cli
-    github_id: nix-community/nixos-cli
+  - github_id: nix-community/nixos-cli
     description: >
       A unified NixOS tooling replacement for nixos-* utilities.
     category: command-line-tools
-  - name: nixpkgs-fmt
-    github_id: nix-community/nixpkgs-fmt
+  - github_id: nix-community/nixpkgs-fmt
     description: >
       Nix code formatter for nixpkgs.
     category: command-line-tools
-  - name: nixpkgs-hammering
-    github_id: jtojnar/nixpkgs-hammering
+  - github_id: jtojnar/nixpkgs-hammering
     description: >
       An opinionated linter for Nixpkgs package expressions.
     category: command-line-tools
-  - name: nixpkgs-lint
-    github_id: nix-community/nixpkgs-lint
+  - github_id: nix-community/nixpkgs-lint
     description: >
       A fast semantic linter for Nix using tree-sitter.
     category: command-line-tools
-  - name: nixpkgs-track
-    github_id: uncenter/nixpkgs-track
+  - github_id: uncenter/nixpkgs-track
     description: >
       Track where Nixpkgs pull requests have reached.
     category: command-line-tools
-  - name: nixpkgs-tracker
-    github_id: ocfox/nixpkgs-tracker
+  - github_id: ocfox/nixpkgs-tracker
     description: >
       Nixpkgs pr tracker, use Github API.
     category: command-line-tools
-  - name: nixpkgs-using
-    github_id: uncenter/nixpkgs-using
+  - github_id: uncenter/nixpkgs-using
     description: >
       Find packages that you use that are currently being updated in Nixpkgs.
     category: command-line-tools
-  - name: nixpkgs-vet
-    github_id: NixOS/nixpkgs-vet
+  - github_id: NixOS/nixpkgs-vet
     description: >
       Tool to vet (check) Nixpkgs, including its pkgs/by-name directory.
     category: command-line-tools
-  - name: nixtract
-    github_id: tweag/nixtract
+  - github_id: tweag/nixtract
     description: >
       A CLI tool to extract the graph of derivations from a Nix flake.
     category: command-line-tools
-  - name: nm2nix
-    github_id: Janik-Haag/nm2nix
+  - github_id: Janik-Haag/nm2nix
     description: >
       Converts .nmconnection files into nix code.
     category: command-line-tools
-  - name: nurl
-    github_id: nix-community/nurl
+  - github_id: nix-community/nurl
     description: >
       Generate Nix fetcher calls from repository URLs.
     category: command-line-tools
-  - name: patchelf
-    github_id: NixOS/patchelf
+  - github_id: NixOS/patchelf
     description: >
       A small utility to modify the dynamic linker and RPATH of ELF executables
     category: command-line-tools
-  - name: patsh
-    github_id: nix-community/patsh
+  - github_id: nix-community/patsh
     description: >
       A command-line tool for patching shell scripts inspired by resholve.
     category: command-line-tools
-  - name: pinix
-    github_id: remi-dupre/pinix
+  - github_id: remi-dupre/pinix
     description: >
       Progress In Nix - Pacman inspired frontend for Nix.
     category: command-line-tools
-  - name: pog
-    github_id: jpetrucciani/pog
+  - github_id: jpetrucciani/pog
     description: >
       A new, powerful way to do bash scripts
     category: command-line-tools
-  - name: r13y.com
-    github_id: grahamc/r13y.com
+  - github_id: grahamc/r13y.com
     description: >
       NixOS Reproducibility Checker.
     category: command-line-tools
-  - name: statix
-    github_id: oppiliappan/statix
+  - github_id: oppiliappan/statix
     description: >
       A linter/fixer to check for and fix antipatterns in Nix code.
     category: command-line-tools
-  - name: styx (dnr)
-    github_id: dnr/styx
+  - github_id: dnr/styx
     description: >
       Alternate nix substitution.
     category: command-line-tools
-  - name: tarnix
-    github_id: puckipedia/tarnix
+  - github_id: puckipedia/tarnix
     description: >
       Who needs NAR files anyways?
     category: command-line-tools
-  - name: treefmt
-    github_id: numtide/treefmt
+  - github_id: numtide/treefmt
     description: >
       One CLI to format the code tree, using formatters such as alejandra,
       prettier, etc.
     category: command-line-tools
-  - name: utf8
-    github_id: figsoda/utf8
+  - github_id: figsoda/utf8
     description: >
       UTF-8 support for Nix.
     category: command-line-tools
-  - name: agent-skills-nix
-    github_id: Kyure-A/agent-skills-nix
+  - github_id: Kyure-A/agent-skills-nix
     description: >
       Declarative management of Agent Skills on Nix with flake-pinned sources,
       discovery, selection, bundling, and Home Manager integration.
     category: ai-tooling
-  - name: llm-agents.nix
-    github_id: numtide/llm-agents.nix
+  - github_id: numtide/llm-agents.nix
     description: >
       Nix packages for AI coding agents and development tools. Automatically
       updated daily.
     category: ai-tooling
-  - name: MCP-NixOS
-    github_id: utensils/mcp-nixos
+  - github_id: utensils/mcp-nixos
     description: >
       An MCP server that provides AI assistants with accurate information about
       NixOS packages, options, Home Manager, and nix-darwin configurations.
     category: ai-tooling
-  - name: mcp-servers-nix
-    github_id: natsukium/mcp-servers-nix
+  - github_id: natsukium/mcp-servers-nix
     description: >
       A Nix-based configuration framework for Model Control Protocol (MCP)
       servers with ready-to-use packages.
     category: ai-tooling
-  - name: ollama-flake
-    github_id: abysssol/ollama-flake
+  - github_id: abysssol/ollama-flake
     description: >
       A nix flake for Ollama.
     category: ai-tooling
-  - name: rigup.nix
-    github_id: YPares/rigup.nix
+  - github_id: YPares/rigup.nix
     description: >
       AI agents and Nix: parametrable skills/instructions and tools, packaged
       together in a reproducible and modular fashion.
     category: ai-tooling
-  - name: any-nix-shell
-    github_id: haslersn/any-nix-shell
+  - github_id: haslersn/any-nix-shell
     description: >
       fish and zsh support for the nix run and nix-shell environments of the Nix
       package manager.
     category: development
-  - name: Arion
-    github_id: hercules-ci/arion
+  - github_id: hercules-ci/arion
     description: >
       Run `docker-compose` with help from Nix/NixOS.
     category: development
-  - name: atom
-    github_id: ekala-project/atom
+  - github_id: ekala-project/atom
     description: >
       Efficient source archive format with deterministic properties
     category: development
-  - name: attic
-    github_id: zhaofengli/attic
+  - github_id: zhaofengli/attic
     description: >
       Multi-tenant Nix Binary Cache.
     category: development
-  - name: attr-cmd
-    github_id: fricklerhandwerk/attr-cmd
+  - github_id: fricklerhandwerk/attr-cmd
     description: >
       Build shell commands from Nix attribute sets.
     category: development
-  - name: buildNodeModules
-    github_id: adisbladis/buildNodeModules
+  - github_id: adisbladis/buildNodeModules
     description: >
       An experiment in improving node packaging for nix. Dead simple.
     category: development
-  - name: buildproxy
-    github_id: polygon/nix-buildproxy
+  - github_id: polygon/nix-buildproxy
     description: >
       Providing reproducible HTTP/HTTPS responders to builds that just can not
       live without
     category: development
-  - name: buildxyz
-    github_id: RaitoBezarius/buildxyz
+  - github_id: RaitoBezarius/buildxyz
     description: >
       Build your Nix package automatically
     category: development
-  - name: cached-nix-shell
-    github_id: xzfc/cached-nix-shell
+  - github_id: xzfc/cached-nix-shell
     description: >
       A `nix-shell` replacement that uses caching to open subsequent shells
       quickly.
     category: development
-  - name: cachix
-    github_id: cachix/cachix
+  - github_id: cachix/cachix
     description: >
       Command line client for Nix binary cache hosting.
     category: development
-  - name: chisel-nix
-    github_id: chipsalliance/chisel-nix
+  - github_id: chipsalliance/chisel-nix
     description: >
       Nix template for the chisel-based industrial designing flows.
     category: development
-  - name: compose2nix
-    github_id: aksiksi/compose2nix
+  - github_id: aksiksi/compose2nix
     description: >
       Generate a NixOS config from a Docker Compose project.
     category: development
-  - name: Devbox
-    github_id: jetify-com/devbox
+  - github_id: jetify-com/devbox
     description: >
       Instant, portable, and predictable development environments.
     category: development
-  - name: devenv
-    github_id: cachix/devenv
+  - github_id: cachix/devenv
     description: >
       A Nix-based tool for creating developer shell environments quickly and
       reproducibly.
     category: development
-  - name: devshell
-    github_id: numtide/devshell
+  - github_id: numtide/devshell
     description: >
       `mkShell` with extra bits and a toml config option to be able to onboard
       non-nix users.
     category: development
-  - name: digga
-    github_id: divnix/digga
+  - github_id: divnix/digga
     description: >
       A Nix flake utility library to structure your home, system, and
       development configurations.
     category: development
-  - name: dream2nix
-    github_id: nix-community/dream2nix
+  - github_id: nix-community/dream2nix
     description: >
       A framework for automatically converting packages from other build systems
       to Nix.
     category: development
-  - name: evil-nix
-    github_id: cdepillabout/evil-nix
+  - github_id: cdepillabout/evil-nix
     description: >
       A Nix library to download files from the internet without requiring a hash
     category: development
-  - name: flake-edit
-    github_id: a-kenji/flake-edit
+  - github_id: a-kenji/flake-edit
     description: >
       Edit your flake inputs with ease.
     category: development
-  - name: flake-utils
-    github_id: numtide/flake-utils
+  - github_id: numtide/flake-utils
     description: >
       Pure Nix flake utility functions to help with writing flakes.
     category: development
-  - name: flake-utils-plus
-    github_id: gytis-ivaskevicius/flake-utils-plus
+  - github_id: gytis-ivaskevicius/flake-utils-plus
     description: >
       A lightweight Nix library flake for painless NixOS flake configuration.
     category: development
-  - name: flake.parts
-    github_id: hercules-ci/flake-parts
+  - github_id: hercules-ci/flake-parts
     description: >
       Minimal Nix modules framework for Flakes: split your flakes into modules
       and get things done with community modules.
     category: development
-  - name: flakelight
-    github_id: nix-community/flakelight
+  - github_id: nix-community/flakelight
     description: >
       A modular flake framework aiming to minimize boilerplate.
     category: development
-  - name: flox
-    github_id: flox/flox
+  - github_id: flox/flox
     description: >
       Manage and share development environments, package projects, and publish
       artifacts anywhere.
     category: development
-  - name: git-hooks.nix
-    github_id: cachix/git-hooks.nix
+  - github_id: cachix/git-hooks.nix
     description: >
       Seamless integration of git hooks with Nix.
     category: development
-  - name: gitignore.nix
-    github_id: hercules-ci/gitignore.nix
+  - github_id: hercules-ci/gitignore.nix
     description: >
       The most feature-complete and easy-to-use `.gitignore` integration.
     category: development
-  - name: globset
-    github_id: pdtpartners/globset
+  - github_id: pdtpartners/globset
     description: >
       Simplify Nix source management using familiar glob patterns
     category: development
-  - name: harmonia
-    github_id: nix-community/harmonia
+  - github_id: nix-community/harmonia
     description: >
       Nix binary cache implemented in Rust.
     category: development
-  - name: haumea
-    github_id: nix-community/haumea
+  - github_id: nix-community/haumea
     description: >
       Filesystem-based module system for the Nix language similar to traditional
       programming languages, with support for file hierarchy and visibility.
     category: development
-  - name: jordanisaacs/kernel-module-flake
-    github_id: jordanisaacs/kernel-module-flake
+  - github_id: jordanisaacs/kernel-module-flake
     description: >
       Nix flake for linux kernel module development with rust support.
     category: development
-  - name: jupyenv
-    github_id: tweag/jupyenv
+  - github_id: tweag/jupyenv
     description: >
       Declarative and reproducible Jupyter environments - powered by Nix.
     category: development
-  - name: kakapo
-    github_id: adisbladis/kakapo
+  - github_id: adisbladis/kakapo
     description: >
       A Nix web bundler because why not
     category: development
-  - name: korora
-    github_id: adisbladis/korora
+  - github_id: adisbladis/korora
     description: >
       A tiny & fast type system for Nix in Nix
     category: development
-  - name: laurn
-    github_id: baloo/laurn
+  - github_id: baloo/laurn
     description: >
       Dev environment isolation
     category: development
-  - name: lorri
-    github_id: nix-community/lorri
+  - github_id: nix-community/lorri
     description: >
       A much better `nix-shell` for development that augments direnv.
     category: development
-  - name: make-shell
-    github_id: nicknovitski/make-shell
+  - github_id: nicknovitski/make-shell
     description: >
       `mkShell` meets modules, a modular almost-drop-in replacement for
       `pkgs.mkShell` function.
     category: development
-  - name: namaka
-    github_id: nix-community/namaka
+  - github_id: nix-community/namaka
     description: >
       Snapshot testing for Nix based on haumea.
     category: development
-  - name: nil
-    github_id: oxalica/nil
+  - github_id: oxalica/nil
     description: >
       NIx Language server, an incremental analysis assistent for writing in Nix.
     category: development
-  - name: niv
-    github_id: nmattia/niv
+  - github_id: nmattia/niv
     description: >
       Easy dependency management for Nix projects with package pinning.
     category: development
-  - name: Nix Durability Tests
-    github_id: squalus/nix-durability-tests
+  - github_id: squalus/nix-durability-tests
     description: >
       Tests to reproduce Nix durablity problems.
     category: development
-  - name: nix-direnv
-    github_id: nix-community/nix-direnv
+  - github_id: nix-community/nix-direnv
     description: >
       A fast loader and flake-compliant configuration for the direnv environment
       auto-loader.
     category: development
-  - name: nix-fast-build
-    github_id: Mic92/nix-fast-build
+  - github_id: Mic92/nix-fast-build
     description: >
       Combine the power of nix-eval-jobs with nix-output-monitor to speed-up
       your evaluation and building process.
     category: development
-  - name: nix-filter
-    github_id: numtide/nix-filter
+  - github_id: numtide/nix-filter
     description: >
       A small self-contained source filtering lib.
     category: development
-  - name: nix-health
-    github_id: juspay/nix-health
+  - github_id: juspay/nix-health
     description: >
       A program to check the health of your Nix install.
     category: development
-  - name: nix-ld
-    github_id: nix-community/nix-ld
+  - github_id: nix-community/nix-ld
     description: >
       Run unpatched dynamic binaries on NixOS.
     category: development
-  - name: nix-plugins
-    github_id: shlevy/nix-plugins
+  - github_id: shlevy/nix-plugins
     description: >
       Collection of miscellaneous plugins for the nix expression language
     category: development
-  - name: nix-serve-ng
-    github_id: aristanetworks/nix-serve-ng
+  - github_id: aristanetworks/nix-serve-ng
     description: >
       A drop-in replacement for nix-serve that is faster and more reliable.
     category: development
-  - name: nix-super
-    github_id: privatevoid-net/nix-super
+  - github_id: privatevoid-net/nix-super
     description: >
       A fork of the Nix package manager.
     category: development
-  - name: nix-systems
-    github_id: nix-systems/nix-systems
+  - github_id: nix-systems/nix-systems
     description: >
       Externally extensible flake systems
     category: development
-  - name: nix-unit
-    github_id: nix-community/nix-unit
+  - github_id: nix-community/nix-unit
     description: >
       Unit testing for Nix code.
     category: development
-  - name: nix-update
-    github_id: Mic92/nix-update
+  - github_id: Mic92/nix-update
     description: >
       Update versions/source hashes of nix packages.
     category: development
-  - name: nixcrpkgs
-    github_id: pololu/nixcrpkgs
+  - github_id: pololu/nixcrpkgs
     description: >
       Tools for cross-compiling standalone applications using Nix.
     category: development
-  - name: nixd
-    github_id: nix-community/nixd
+  - github_id: nix-community/nixd
     description: >
       Nix language server, based on Nix libraries.
     category: development
-  - name: nixdoc
-    github_id: nix-community/nixdoc
+  - github_id: nix-community/nixdoc
     description: >
       Tool to generate documentation for Nix library functions.
     category: development
-  - name: nixos-vscode-server
-    github_id: nix-community/nixos-vscode-server
+  - github_id: nix-community/nixos-vscode-server
     description: >
       Visual Studio Code Server support in NixOS.
     category: development
-  - name: nixpkgs-review
-    github_id: Mic92/nixpkgs-review
+  - github_id: Mic92/nixpkgs-review
     description: >
       The best tool to verify that a pull-request in Nixpkgs is building
       properly.
     category: development
-  - name: Nixtest
-    gitlab_id: TECHNOFAB/nixtest
+  - github_id: TECHNOFAB11/Nixtest
     description: >
       Testing framework for Nix, with snapshot and unit test support, JUnit
       generation etc.
     category: development
-  - name: nixpkgs-update
-    github_id: nix-community/nixpkgs-update
+  - github_id: nix-community/nixpkgs-update
     description: >
       Semi-automatic updating of nixpkgs packages.
     category: development
-  - name: nixseparatedebuginfod
-    github_id: symphorien/nixseparatedebuginfod
+  - github_id: symphorien/nixseparatedebuginfod
     description: >
       Downloads and provides debug symbols and source code for nix derivations
       to debuggers as needed.
     category: development
-  - name: nixt
-    github_id: nix-community/nixt
+  - github_id: nix-community/nixt
     description: >
       Simple unit-testing for Nix.
     category: development
-  - name: npins
-    github_id: andir/npins
+  - github_id: andir/npins
     description: >
       A simple tool for handling different types of dependencies in a Nix
       project.
     category: development
-  - name: nvfetcher
-    github_id: berberman/nvfetcher
+  - github_id: berberman/nvfetcher
     description: >
       Generate nix sources expr for the latest version of packages
     category: development
-  - name: omnix
-    github_id: juspay/omnix
+  - github_id: juspay/omnix
     description: >
       A Nix companion to improve developer experience.
     category: development
-  - name: peerix
-    github_id: cid-chan/peerix
+  - github_id: cid-chan/peerix
     description: >
       Peer2Peer Nix-Binary-Cache.
     category: development
-  - name: pkgs-modules
-    github_id: DavHau/pkgs-modules
+  - github_id: DavHau/pkgs-modules
     description: >
       The Ideal interface for configuring packages
     category: development
-  - name: POP
-    github_id: divnix/POP
+  - github_id: divnix/POP
     description: >
       Pure Object Prototypes
     category: development
-  - name: rand-nix
-    github_id: figsoda/rand-nix
+  - github_id: figsoda/rand-nix
     description: >
       Eval-time random number generator for Nix without IFD.
     category: development
-  - name: remote-execution-nix
-    github_id: tweag/remote-execution-nix
+  - github_id: tweag/remote-execution-nix
     description: >
       Nix to bazel-re proxy.
     category: development
-  - name: rnix-lsp
-    github_id: nix-community/rnix-lsp
+  - github_id: nix-community/rnix-lsp
     description: >
       A syntax-checking language server for Nix.
     category: development
-  - name: rnix-parser
-    github_id: nix-community/rnix-parser
+  - github_id: nix-community/rnix-parser
     description: >
       A Nix parser written in Rust.
     category: development
-  - name: robotnix
-    github_id: nix-community/robotnix
+  - github_id: nix-community/robotnix
     description: >
       A declarative and reproducible build system for Android (AOSP) images.
     category: development
-  - name: services-flake
-    github_id: juspay/services-flake
+  - github_id: juspay/services-flake
     description: >
       A NixOS-like service configuration framework for Nix flakes.
     category: development
-  - name: Snowfall Lib
-    github_id: snowfallorg/lib
+  - github_id: snowfallorg/lib
     description: >
       A library that makes it easy to manage your Nix flake by imposing an
       opinionated file structure.
     category: development
-  - name: ssh-participation
-    github_id: tweag/ssh-participation
+  - github_id: tweag/ssh-participation
     description: >
       An ssh server that creates new users on-the-fly, great for letting users
       participate in a demo
     category: development
-  - name: styx
-    github_id: styx-static/styx
+  - github_id: styx-static/styx
     description: >
       Static site generator in Nix expression language.
     category: development
-  - name: templates
-    github_id: nix-community/templates
+  - github_id: nix-community/templates
     description: >
       Project templates for many languages using Nix flakes.
     category: development
-  - name: tree-sitter-nix
-    github_id: nix-community/tree-sitter-nix
+  - github_id: nix-community/tree-sitter-nix
     description: >
       Nix grammar for tree-sitter.
     category: development
-  - name: treefmt-nix
-    github_id: numtide/treefmt-nix
+  - github_id: numtide/treefmt-nix
     description: >
       A formatter that allows formatting all your project files with a single
       command, all via a single `.nix` file.
     category: development
-  - name: Typix
-    github_id: loqusion/typix
+  - github_id: loqusion/typix
     description: >
       Deterministic Typst compilation with Nix
     category: development
-  - name: zellij-nix
-    github_id: a-kenji/zellij-nix
+  - github_id: a-kenji/zellij-nix
     description: >
       Zellij Nix Environment
     category: development
-  - name: zephyr-nix
-    github_id: adisbladis/zephyr-nix
+  - github_id: adisbladis/zephyr-nix
     description: >
       Develop Zephyr projects using Nix.
     category: development
-  - name: zmk-nix
-    github_id: lilyinstarlight/zmk-nix
+  - github_id: lilyinstarlight/zmk-nix
     description: >
       Build system and configuration files for generating and building ZMK
       firmware with Nix.
     category: development
-  - name: android-nixpkgs
-    github_id: tadfisher/android-nixpkgs
+  - github_id: tadfisher/android-nixpkgs
     description: >
       Nix-packaged Android SDK.
     category: programming-languages
-  - name: Bundix
-    github_id: nix-community/bundix
+  - github_id: nix-community/bundix
     description: >
       Generates a Nix expression for your Bundler-managed application.
     category: programming-languages
-  - name: cabal2nix
-    github_id: NixOS/cabal2nix
+  - github_id: NixOS/cabal2nix
     description: >
       Converts a Cabal file into a Nix build expression.
     category: programming-languages
-  - name: cargo2nix
-    github_id: cargo2nix/cargo2nix
+  - github_id: cargo2nix/cargo2nix
     description: >
       Granular builds of Rust projects for Nix.
     category: programming-languages
-  - name: clj-nix
-    github_id: jlesquembre/clj-nix
+  - github_id: jlesquembre/clj-nix
     description: >
       Nix helper functions for Clojure projects.
     category: programming-languages
-  - name: composer-plugin-nixify
-    github_id: stephank/composer-plugin-nixify
+  - github_id: stephank/composer-plugin-nixify
     description: >
       Composer plugin to help with Nix packaging.
     category: programming-languages
-  - name: composer2nix
-    github_id: svanderburg/composer2nix
+  - github_id: svanderburg/composer2nix
     description: >
       Generate Nix expressions to build composer packages.
     category: programming-languages
-  - name: composition-c4
-    github_id: fossar/composition-c4
+  - github_id: fossar/composition-c4
     description: >
       Support for building composer packages from a `composer.lock` (using IFD).
     category: programming-languages
-  - name: CppNix
-    github_id: roberth/CppNix
+  - github_id: roberth/CppNix
     description: >
       a Nix-based C preprocessor
     category: programming-languages
-  - name: crane
-    github_id: ipetkov/crane
+  - github_id: ipetkov/crane
     description: >
       A Nix library for building Cargo projects with incremental artifact
       caching.
     category: programming-languages
-  - name: crate2nix
-    github_id: nix-community/crate2nix
+  - github_id: nix-community/crate2nix
     description: >
       rebuild only changed crates in CI with crate2nix and nix
     category: programming-languages
-  - name: crystal2nix
-    github_id: nix-community/crystal2nix
+  - github_id: nix-community/crystal2nix
     description: >
       Convert `shard.lock` into Nix expressions.
     category: programming-languages
-  - name: Easy PureScript Nix
-    github_id: justinwoo/easy-purescript-nix
+  - github_id: justinwoo/easy-purescript-nix
     description: >
       A project to easily use PureScript and other tools with Nix.
     category: programming-languages
-  - name: easy-hls-nix
-    github_id: jkachmar/easy-hls-nix
+  - github_id: jkachmar/easy-hls-nix
     description: >
       Easy Haskell Language Server tooling with Nix.
     category: programming-languages
-  - name: elm2nix
-    github_id: cachix/elm2nix
+  - github_id: cachix/elm2nix
     description: >
       Convert `elm.json` into Nix expressions.
     category: programming-languages
-  - name: fenix
-    github_id: nix-community/fenix
+  - github_id: nix-community/fenix
     description: >
       Rust toolchains and Rust analyzer nightly for nix.
     category: programming-languages
-  - name: ghc.nix
-    github_id: alpmestan/ghc.nix
+  - github_id: alpmestan/ghc.nix
     description: >
       Nix (shell) expression for working on GHC
     category: programming-languages
-  - name: gomod2nix
-    github_id: nix-community/gomod2nix
+  - github_id: nix-community/gomod2nix
     description: >
       Convert applications using Go modules to Nix expressions.
     category: programming-languages
-  - name: gradle2nix
-    github_id: tadfisher/gradle2nix
+  - github_id: tadfisher/gradle2nix
     description: >
       Generate Nix expressions which build Gradle-based projects.
     category: programming-languages
-  - name: haskell-flake
-    github_id: srid/haskell-flake
+  - github_id: srid/haskell-flake
     description: >
       A `flake-parts` Nix module for Haskell development.
     category: programming-languages
-  - name: haskell-nix
-    github_id: Gabriella439/haskell-nix
+  - github_id: Gabriella439/haskell-nix
     description: >
       Nix and Haskell in production
     category: programming-languages
-  - name: haskell.nix
-    github_id: input-output-hk/haskell.nix
+  - github_id: input-output-hk/haskell.nix
     description: >
       Alternative Haskell Infrastructure for Nixpkgs.
     category: programming-languages
-  - name: haxix
-    github_id: MadMcCrow/haxix
+  - github_id: MadMcCrow/haxix
     description: >
       Nix flake to build haxe/Heaps.
     category: programming-languages
-  - name: hnix
-    github_id: haskell-nix/hnix
+  - github_id: haskell-nix/hnix
     description: >
       A Haskell re-implementation of the Nix expression language
     category: programming-languages
-  - name: kebab
-    github_id: bwkam/kebab
+  - github_id: bwkam/kebab
     description: >
       Haxe packages for Nix.
     category: programming-languages
-  - name: lean4-nix
-    github_id: lenianiva/lean4-nix
+  - github_id: lenianiva/lean4-nix
     description: >
       Nix flake build for Lean 4, and `lake2nix`.
     category: programming-languages
-  - name: mach-nix
-    github_id: DavHau/mach-nix
+  - github_id: DavHau/mach-nix
     description: >
       Create highly reproducible python environments.
     category: programming-languages
-  - name: naersk
-    github_id: nix-community/naersk
+  - github_id: nix-community/naersk
     description: >
       Build Rust packages directly from `Cargo.lock`.
     category: programming-languages
-  - name: Napalm
-    github_id: nix-community/napalm
+  - github_id: nix-community/napalm
     description: >
       Support for building npm packages in Nix with a lightweight npm registry.
     category: programming-languages
-  - name: nickel
-    github_id: tweag/nickel
+  - github_id: tweag/nickel
     description: >
       Better configuration for less.
     category: programming-languages
-  - name: nijs
-    github_id: svanderburg/nijs
+  - github_id: svanderburg/nijs
     description: >
       NiJS: An internal DSL for Nix in JavaScript.
     category: programming-languages
-  - name: nix-cargo-integration
-    github_id: yusdacra/nix-cargo-integration
+  - github_id: yusdacra/nix-cargo-integration
     description: >
       Library to easily and effortlessly integrate Cargo projects with Nix.
     category: programming-languages
-  - name: nix-dart
-    github_id: tadfisher/nix-dart
+  - github_id: tadfisher/nix-dart
     description: >
       Nix builder for Dart packages.
     category: programming-languages
-  - name: nix-gleam
-    github_id: arnarg/nix-gleam
+  - github_id: arnarg/nix-gleam
     description: >
       Generic Nix builder for Gleam applications.
     category: programming-languages
-  - name: nix-haskell-mode
-    github_id: matthewbauer/nix-haskell-mode
+  - github_id: matthewbauer/nix-haskell-mode
     description: >
       Automatic Haskell setup in Emacs.
     category: programming-languages
-  - name: nix-phps
-    github_id: fossar/nix-phps
+  - github_id: fossar/nix-phps
     description: >
       Flake containing old and unmaintained PHP versions (intended for CI use).
     category: programming-languages
-  - name: nix-shell
-    github_id: loophp/nix-shell
+  - github_id: loophp/nix-shell
     description: >
       Nix shells for PHP development.
     category: programming-languages
-  - name: nixduino
-    github_id: boredom101/nixduino
+  - github_id: boredom101/nixduino
     description: >
       Nix-based tool to help build Arduino sketches.
     category: programming-languages
-  - name: nixkell
-    github_id: pwm/nixkell
+  - github_id: pwm/nixkell
     description: >
       A Haskell project template using Nix and direnv.
     category: programming-languages
-  - name: nixlisp
-    github_id: utdemir/nixlisp
+  - github_id: utdemir/nixlisp
     description: >
       A Lisp implementation in Nix.
     category: programming-languages
-  - name: nixpkgs-python
-    github_id: cachix/nixpkgs-python
+  - github_id: cachix/nixpkgs-python
     description: >
       All Python versions, kept up-to-date on hourly basis using Nix.
     category: programming-languages
-  - name: nocargo
-    github_id: oxalica/nocargo
+  - github_id: oxalica/nocargo
     description: >
       Build Rust crates with Nix Build System.
     category: programming-languages
-  - name: node2nix
-    github_id: svanderburg/node2nix
+  - github_id: svanderburg/node2nix
     description: >
       Generate Nix expression from a `package.json` (or `package-lock.json`) (to
       be stored as files).
     category: programming-languages
-  - name: npmlock2nix
-    github_id: nix-community/npmlock2nix
+  - github_id: nix-community/npmlock2nix
     description: >
       Generate Nix expressions from a `package-lock.json` (in-memory), primarily
       for web projects.
     category: programming-languages
-  - name: opam2nix
-    github_id: timbertson/opam2nix
+  - github_id: timbertson/opam2nix
     description: >
       Generate Nix expressions from opam packages.
     category: programming-languages
-  - name: poetry2nix
-    github_id: nix-community/poetry2nix
+  - github_id: nix-community/poetry2nix
     description: >
       Build Python packages directly from Poetry's `poetry.lock` files.
     category: programming-languages
-  - name: purs-nix
-    github_id: purs-nix/purs-nix
+  - github_id: purs-nix/purs-nix
     description: >
       CLI and library combo designed for managing PureScript projects using Nix.
     category: programming-languages
-  - name: pyproject.nix
-    github_id: pyproject-nix/pyproject.nix
+  - github_id: pyproject-nix/pyproject.nix
     description: >
       A collection of Nix utilities to work with Python projects.
     category: programming-languages
-  - name: python-nix
-    github_id: tweag/python-nix
+  - github_id: tweag/python-nix
     description: >
       Python-Nix FFI library using the new C API
     category: programming-languages
-  - name: ruby-nix
-    github_id: inscapist/ruby-nix
+  - github_id: inscapist/ruby-nix
     description: >
       Generates reproducible ruby/bundler app environment with Nix.
     category: programming-languages
-  - name: rust-nix-templater
-    github_id: yusdacra/rust-nix-templater
+  - github_id: yusdacra/rust-nix-templater
     description: >
       Generates Nix build and development files for Rust projects.
     category: programming-languages
-  - name: rust-overlay
-    github_id: oxalica/rust-overlay
+  - github_id: oxalica/rust-overlay
     description: >
       Pure and reproducible nix overlay of binary distributed Rust toolchains.
     category: programming-languages
-  - name: sbt-derivation
-    github_id: zaninime/sbt-derivation
+  - github_id: zaninime/sbt-derivation
     description: >
       mkDerivation for sbt, similar to buildGoModule.
     category: programming-languages
-  - name: static-haskell-nix
-    github_id: nh2/static-haskell-nix
+  - github_id: nh2/static-haskell-nix
     description: >
       Easily build most Haskell programs into fully static Linux executables.
     category: programming-languages
-  - name: tex2nix
-    github_id: rgri/tex2nix
+  - github_id: rgri/tex2nix
     description: >
       Generate texlive nix expressions for documents.
     category: programming-languages
-  - name: tvix
-    github_id: tvlfyi/tvix
+  - github_id: tvlfyi/tvix
     description: >
       Tvix - A Rust implementation of Nix.
     category: programming-languages
-  - name: uv2nix
-    github_id: pyproject-nix/uv2nix
+  - github_id: pyproject-nix/uv2nix
     description: >
       Ingest uv workspaces using Nix
     category: programming-languages
-  - name: zon2nix
-    github_id: nix-community/zon2nix
+  - github_id: nix-community/zon2nix
     description: >
       Convert the dependencies in `build.zig.zon` to a Nix expression.
     category: programming-languages
-  - name: dns.nix
-    github_id: nix-community/dns.nix
+  - github_id: nix-community/dns.nix
     description: >
       A Nix DSL for DNS zone files.
     category: nixos-modules
-  - name: hjem
-    github_id: feel-co/hjem
+  - github_id: feel-co/hjem
     description: >
       Streamlined, elegant $HOME management with Nix
     category: nixos-modules
-  - name: Home Manager
-    github_id: nix-community/home-manager
+  - github_id: nix-community/home-manager
     description: >
       Manage your user configuration just like NixOS.
     category: nixos-modules
-  - name: hyprland-protocols
-    github_id: hyprwm/hyprland-protocols
+  - github_id: hyprwm/hyprland-protocols
     description: >
       Wayland protocol extensions for Hyprland
     category: nixos-modules
-  - name: impermanence
-    github_id: nix-community/impermanence
+  - github_id: nix-community/impermanence
     description: >
       Lets you choose what files and directories you want to keep between
       reboots.
     category: nixos-modules
-  - name: Jovian-NixOS
-    github_id: Jovian-Experiments/Jovian-NixOS
+  - github_id: Jovian-Experiments/Jovian-NixOS
     description: >
       NixOS modules for gaming with Steam Deck compatibility.
     category: nixos-modules
-  - name: lanzaboote
-    github_id: nix-community/lanzaboote
+  - github_id: nix-community/lanzaboote
     description: >
       Secure Boot for NixOS.
     category: nixos-modules
-  - name: mineflake
-    github_id: nix-community/mineflake
+  - github_id: nix-community/mineflake
     description: >
       Declarative Minecraft server in NixOS.
     category: nixos-modules
-  - name: musnix
-    github_id: musnix/musnix
+  - github_id: musnix/musnix
     description: >
       Do real-time audio work in NixOS.
     category: nixos-modules
-  - name: native-access-nix
-    github_id: yusefnapora/native-access-nix
+  - github_id: yusefnapora/native-access-nix
     description: >
       A nixy way to install Native Instruments plugins using wine.
     category: nixos-modules
-  - name: nether
-    github_id: krebs/nether
+  - github_id: krebs/nether
     description: >
       zerotier network configuration as a NixOS flake.
     category: nixos-modules
-  - name: nix-bitcoin
-    github_id: fort-nix/nix-bitcoin
+  - github_id: fort-nix/nix-bitcoin
     description: >
       Modules and packages for Bitcoin nodes with higher-layer protocols with an
       emphasis on security.
     category: nixos-modules
-  - name: nix-darwin
-    github_id: nix-darwin/nix-darwin
+  - github_id: nix-darwin/nix-darwin
     description: >
       Manage macOS configuration just like on NixOS.
     category: nixos-modules
-  - name: nix-homebrew
-    github_id: zhaofengli/nix-homebrew
+  - github_id: zhaofengli/nix-homebrew
     description: >
       Manages Homebrew installations on macOS using nix-darwin, with pinned
       versions and declarative tap management.
     category: nixos-modules
-  - name: nix-minecraft
-    github_id: Infinidoge/nix-minecraft
+  - github_id: Infinidoge/nix-minecraft
     description: >
       An attempt to better support Minecraft-related content for the Nix
       ecosystem.
     category: nixos-modules
-  - name: nix-mineral
-    github_id: cynicsketch/nix-mineral
+  - github_id: cynicsketch/nix-mineral
     description: >
       Conveniently and reasonably harden NixOS.
     category: nixos-modules
-  - name: nix-steam-servers
-    github_id: scottbot95/nix-steam-servers
+  - github_id: scottbot95/nix-steam-servers
     description: >
       Nix packages and NixOS modules for managing Steam game servers.
     category: nixos-modules
-  - name: nix-topology
-    github_id: oddlama/nix-topology
+  - github_id: oddlama/nix-topology
     description: >
       Generate infrastructure and network diagrams directly from your NixOS
       configuration.
     category: nixos-modules
-  - name: nixarr
-    github_id: rasmus-kirk/nixarr
+  - github_id: rasmus-kirk/nixarr
     description: >
       The Media Server Nixos Module.
     category: nixos-modules
-  - name: nixGL
-    github_id: nix-community/nixGL
+  - github_id: nix-community/nixGL
     description: >
       A wrapper tool for nix OpenGL application.
     category: nixos-modules
-  - name: nixiosk
-    github_id: matthewbauer/nixiosk
+  - github_id: matthewbauer/nixiosk
     description: >
       Declarative Kiosk systems built with NixOS.
     category: nixos-modules
-  - name: nixos-cosmic
-    github_id: lilyinstarlight/nixos-cosmic
+  - github_id: lilyinstarlight/nixos-cosmic
     description: >
       Flake for using COSMIC on NixOS.
     category: nixos-modules
-  - name: NixOS-DNS
-    github_id: Janik-Haag/NixOS-DNS
+  - github_id: Janik-Haag/NixOS-DNS
     description: >
       Manage your DNS zones with NixOS.
     category: nixos-modules
-  - name: nixos-facter
-    github_id: nix-community/nixos-facter
+  - github_id: nix-community/nixos-facter
     description: >
       Declarative hardware configuration for NixOS.
     category: nixos-modules
-  - name: nixos-facter-modules
-    github_id: nix-community/nixos-facter-modules
+  - github_id: nix-community/nixos-facter-modules
     description: >
       A series of NixOS modules to be used in conjunction with nixos-facter.
     category: nixos-modules
-  - name: nixos-hardware
-    github_id: NixOS/nixos-hardware
+  - github_id: NixOS/nixos-hardware
     description: >
       A collection of NixOS modules covering hardware quirks.
     category: nixos-modules
-  - name: nixos-router
-    github_id: chayleaf/nixos-router
+  - github_id: chayleaf/nixos-router
     description: >
       A NixOS router framework
     category: nixos-modules
-  - name: nixos-unified
-    github_id: srid/nixos-unified
+  - github_id: srid/nixos-unified
     description: >
       Unify NixOS + nix-darwin + home-manager configuration in a single flake,
       while providing a consistent interface at DX and UX level.
     category: nixos-modules
-  - name: NixOS-WSL
-    github_id: nix-community/NixOS-WSL
+  - github_id: nix-community/NixOS-WSL
     description: >
       Modules for running NixOS on the Windows Subsystem for Linux.
     category: nixos-modules
-  - name: notnft
-    github_id: chayleaf/notnft
+  - github_id: chayleaf/notnft
     description: >
       Nix DSL for nftables
     category: nixos-modules
-  - name: Preservation
-    github_id: nix-community/preservation
+  - github_id: nix-community/preservation
     description: >
       Declarative management of non-volatile system state for NixOS.
     category: nixos-modules
-  - name: Self Host Blocks
-    github_id: ibizaman/selfhostblocks
+  - github_id: ibizaman/selfhostblocks
     description: >
       Modular server management based on NixOS modules and focused on best
       practices.
     category: nixos-modules
-  - name: srvos
-    github_id: nix-community/srvos
+  - github_id: nix-community/srvos
     description: >
       NixOS profiles for servers.
     category: nixos-modules
-  - name: systemd-nix
-    github_id: serokell/systemd-nix
+  - github_id: serokell/systemd-nix
     description: >
       Generate systemd units from NixOS-style descriptions.
     category: nixos-modules
-  - name: userborn
-    github_id: nikstur/userborn
+  - github_id: nikstur/userborn
     description: >
       Declaratively bear (manage) Linux users and groups.
     category: nixos-modules
-  - name: base16.nix
-    github_id: SenchoPens/base16.nix
+  - github_id: SenchoPens/base16.nix
     description: >
       Flake way to theme programs in base16 colorschemes, mustache template
       support included.
     category: theming
-  - name: catppuccin/nix
-    github_id: catppuccin/nix
+  - github_id: catppuccin/nix
     description: >
       Catppuccin for Nix brings the soothing pastel aesthetics of the Catppuccin
       theme to your NixOS and home-manager configurations.
     category: theming
-  - name: high-quality-nix-content
-    github_id: gytis-ivaskevicius/high-quality-nix-content
+  - github_id: gytis-ivaskevicius/high-quality-nix-content
     description: >
       GitHub repository containing highest quality Nix/NixOS content.
     category: theming
-  - name: nix-colors
-    github_id: Misterio77/nix-colors
+  - github_id: Misterio77/nix-colors
     description: >
       Modules and schemes to make theming with Nix awesome.
     category: theming
-  - name: nix-wallpaper
-    github_id: lunik1/nix-wallpaper
+  - github_id: lunik1/nix-wallpaper
     description: >
       A configurable wallpaper for nix systems.
     category: theming
-  - name: spicetify-nix
-    github_id: Gerg-L/spicetify-nix
+  - github_id: Gerg-L/spicetify-nix
     description: >
       A nix library for modifying spotify with spicetify
     category: theming
-  - name: Stylix
-    github_id: nix-community/stylix
+  - github_id: nix-community/stylix
     description: >
       System-wide colorscheming and typography for NixOS.
     category: theming
-  - name: awesome-nix-hpc
-    github_id: freuk/awesome-nix-hpc
+  - github_id: freuk/awesome-nix-hpc
     description: >
       High Performance Computing package sets.
     category: overlays
-  - name: chaotic-nyx
-    github_id: chaotic-cx/nyx
+  - github_id: chaotic-cx/nyx
     description: >
       Daily bumped bleeding edge packages like `mesa_git` & others that aren't
       yet in Nixpkgs. Created by the makers of Chaotic-AUR.
     category: overlays
-  - name: dreampkgs
-    github_id: nix-community/dreampkgs
+  - github_id: nix-community/dreampkgs
     description: >
       A collection of software packages managed with dream2nix
     category: overlays
-  - name: emacs-overlay
-    github_id: nix-community/emacs-overlay
+  - github_id: nix-community/emacs-overlay
     description: >
       Bleeding edge Emacs overlay.
     category: overlays
-  - name: geospatial-nix
-    github_id: imincik/geospatial-nix
+  - github_id: imincik/geospatial-nix
     description: >
       Geospatial packages repository and environment.
     category: overlays
-  - name: hackpkgs
-    github_id: applePrincess/hackpkgs
+  - github_id: applePrincess/hackpkgs
     description: >
       nixpkgs aiming for exploiting tools, which may include non-official
       package or difficult to push to mainstream.
     category: overlays
-  - name: hamnix
-    github_id: MatthewCroughan/hamnix
+  - github_id: MatthewCroughan/hamnix
     description: >
       A collection of Amateur Radio software packaged for Nix.
     category: overlays
-  - name: ngipkgs
-    github_id: ngi-nix/ngipkgs
+  - github_id: ngi-nix/ngipkgs
     description: >
       Nix packages and services for projects supported through the NGI program.
     category: overlays
-  - name: nix-casks
-    github_id: atahanyorganci/nix-casks
+  - github_id: atahanyorganci/nix-casks
     description: >
       Transforms Homebrew casks into Nix derivations, enabling installation of
       macOS GUI applications without Homebrew.
     category: overlays
-  - name: nixcasks
-    github_id: jcszymansk/nixcasks
+  - github_id: jcszymansk/nixcasks
     description: >
       Homebrew casks, nixified.
     category: overlays
-  - name: nixpkgs-cuda-ci
-    github_id: SomeoneSerge/nixpkgs-cuda-ci
+  - github_id: SomeoneSerge/nixpkgs-cuda-ci
     description: >
       Building and caching nixpkgs with cudaSupport=true.
     category: overlays
-  - name: nixpkgs-esp-dev
-    github_id: mirrexagon/nixpkgs-esp-dev
+  - github_id: mirrexagon/nixpkgs-esp-dev
     description: >
       Nix flake and overlay for ESP8266 and ESP32 development.
     category: overlays
-  - name: nixpkgs-firefox-darwin
-    github_id: bandithedoge/nixpkgs-firefox-darwin
+  - github_id: bandithedoge/nixpkgs-firefox-darwin
     description: >
       Automatically updated Firefox binary packages for macOS.
     category: overlays
-  - name: nixpkgs-mozilla
-    github_id: mozilla/nixpkgs-mozilla
+  - github_id: mozilla/nixpkgs-mozilla
     description: >
       Mozilla overlay for Nixpkgs.
     category: overlays
-  - name: nixpkgs-wayland
-    github_id: nix-community/nixpkgs-wayland
+  - github_id: nix-community/nixpkgs-wayland
     description: >
       Bleeding-edge Wayland packages.
     category: overlays
-  - name: nixpkgs-xr
-    github_id: nix-community/nixpkgs-xr
+  - github_id: nix-community/nixpkgs-xr
     description: >
       Automated packages for XR/AR/VR tools and apps for NixOS
     category: overlays
-  - name: NUR
-    github_id: nix-community/NUR
+  - github_id: nix-community/NUR
     description: >
       Nix User Repositories.
     category: overlays
-  - name: redoxpkgs
-    github_id: nix-community/redoxpkgs
+  - github_id: nix-community/redoxpkgs
     description: >
       Cross-compile to Redox using Nix.
     category: overlays
-  - name: System Manager
-    github_id: numtide/system-manager
+  - github_id: numtide/system-manager
     description: >
       A non-NixOS Linux system configuration tool built on Nix.
     category: overlays
-  - name: talon-nix
-    github_id: nix-community/talon-nix
+  - github_id: nix-community/talon-nix
     description: >
       Auto packaging for Talon Voice
     category: overlays
-  - name: agenix
-    github_id: ryantm/agenix
+  - github_id: ryantm/agenix
     description: >
       age-encrypted secrets for NixOS and Home manager
     category: security
-  - name: agenix-rekey
-    github_id: oddlama/agenix-rekey
+  - github_id: oddlama/agenix-rekey
     description: >
       An agenix extension adding secret generation and automatic rekeying using
       a YubiKey or master-identity
     category: security
-  - name: bombon
-    github_id: nikstur/bombon
+  - github_id: nikstur/bombon
     description: >
       Nix CycloneDX Software Bills of Materials (SBOMs)
     category: security
-  - name: genealogos
-    github_id: tweag/genealogos
+  - github_id: tweag/genealogos
     description: >
       A Nix sbom generator
     category: security
-  - name: kanidm-provision
-    github_id: oddlama/kanidm-provision
+  - github_id: oddlama/kanidm-provision
     description: >
       A small utility to help with kanidm provisioning
     category: security
-  - name: nix-security-box
-    github_id: fabaff/nix-security-box
+  - github_id: fabaff/nix-security-box
     description: >
       Tool set for Information security professionals and all others.
     category: security
-  - name: nix-security-tracker
-    github_id: Nix-Security-WG/nix-security-tracker
+  - github_id: Nix-Security-WG/nix-security-tracker
     description: >
       Web service for managing information on vulnerabilities in software
       distributed through Nixpkgs.
     category: security
-  - name: opnix
-    github_id: mrjones2014/opnix
+  - github_id: mrjones2014/opnix
     description: >
       Native secret management for NixOS using 1Password.
     category: security
-  - name: ragenix
-    github_id: yaxitech/ragenix
+  - github_id: yaxitech/ragenix
     description: >
       age-encrypted secrets for NixOS; drop-in replacement for agenix.
     category: security
-  - name: regula-nix
-    github_id: JeremiahSecrist/regula-nix
+  - github_id: JeremiahSecrist/regula-nix
     description: >
       This project aims to help implement and enforce various security standards
       in NixOS.
     category: security
-  - name: sbomnix
-    github_id: tiiuae/sbomnix
+  - github_id: tiiuae/sbomnix
     description: >
       A suite of utilities to help with software supply chain challenges on nix
       targets
     category: security
-  - name: scalpel
-    github_id: polygon/scalpel
+  - github_id: polygon/scalpel
     description: >
       Minimally invasive safe secret provisioning to Nix-generated service
       config files
     category: security
-  - name: schizofox
-    github_id: schizofox/schizofox
+  - github_id: schizofox/schizofox
     description: >
       Hardened Firefox flake for the delusional and the schizophrenics.
     category: security
-  - name: sopswarden
-    github_id: pfassina/sopswarden
+  - github_id: pfassina/sopswarden
     description: >
       SOPS secrets management integrated with Bitwarden for NixOS.
     category: security
-  - name: shoji-nix
-    github_id: AdoPi/shoji-nix
+  - github_id: AdoPi/shoji-nix
     description: >
       Bundle and save your SSH keys with Nix.
     category: security
-  - name: trustix
-    github_id: nix-community/trustix
+  - github_id: nix-community/trustix
     description: >
       Distributed trust and reproducibility tracking for binary caches.
     category: security
-  - name: vulnix
-    github_id: nix-community/vulnix
+  - github_id: nix-community/vulnix
     description: >
       Vulnerability (CVE) scanner for Nix/NixOS.
     category: security
-  - name: nix-idea
-    github_id: NixOS/nix-idea
+  - github_id: NixOS/nix-idea
     description: >
       Nix plugin for the IntelliJ IDEA IDE.
     category: editors-and-ides
-  - name: nix-mode
-    github_id: NixOS/nix-mode
+  - github_id: NixOS/nix-mode
     description: >
       An Emacs major mode for editing Nix expressions.
     category: editors-and-ides
-  - name: NixNeovim
-    github_id: NixNeovim/NixNeovim
+  - github_id: NixNeovim/NixNeovim
     description: >
       Configure Neovim with Nix.
     category: editors-and-ides
-  - name: NixVim
-    github_id: nix-community/nixvim
+  - github_id: nix-community/nixvim
     description: >
       A NeoVim distribution built with Nix modules and Nixpkgs.
     category: editors-and-ides
-  - name: nvf
-    github_id: notashelf/nvf
+  - github_id: notashelf/nvf
     description: >
       Highly modular, configurable, extensible and easy to use Neovim
       configuration in Nix.
     category: editors-and-ides
-  - name: sublime-nix
-    github_id: wmertens/sublime-nix
+  - github_id: wmertens/sublime-nix
     description: >
       Nix syntax highlighting for Sublime Text
     category: editors-and-ides
-  - name: vscode-nix-ide
-    github_id: nix-community/vscode-nix-ide
+  - github_id: nix-community/vscode-nix-ide
     description: >
       Nix language support for Visual Studio Code.
     category: editors-and-ides
-  - name: nix4nvchad
-    github_id: nix-community/nix4nvchad
+  - github_id: nix-community/nix4nvchad
     description: >
       Install NvChad on Nix-based system.
     category: editors-and-ides
-  - name: nix4vscode
-    github_id: nix-community/nix4vscode
+  - github_id: nix-community/nix4vscode
     description: >
       Nix overlay for VSCode.
     category: editors-and-ides
-  - name: NixNeovimPlugins
-    github_id: NixNeovim/NixNeovimPlugins
+  - github_id: NixNeovim/NixNeovimPlugins
     description: >
       Makes all neovim plugins available in nix (Auto updated).
     category: editors-and-ides
-  - name: neovim-nightly-overlay
-    github_id: nix-community/neovim-nightly-overlay
+  - github_id: nix-community/neovim-nightly-overlay
     description: >
       Bleeding edge Neovim overlay.
     category: editors-and-ides
-  - name: Athena
-    github_id: Athena-OS/athena
+  - github_id: Athena-OS/athena
     description: >
       Arch/Nix-based distro focused on Cybersecurity.
     category: distributions
-  - name: celun
-    github_id: celun/celun
+  - github_id: celun/celun
     description: >
       The customizable embedded Linux using Nix.
     category: distributions
-  - name: mobile-nixos
-    github_id: mobile-nixos/mobile-nixos
+  - github_id: mobile-nixos/mobile-nixos
     description: >
       NixOS for mobile devices like phones.
     category: distributions
-  - name: nix-on-droid
-    github_id: nix-community/nix-on-droid
+  - github_id: nix-community/nix-on-droid
     description: >
       Nix-enabled environment for your Android device.
     category: distributions
-  - name: nixbsd
-    github_id: nixos-bsd/nixbsd
+  - github_id: nixos-bsd/nixbsd
     description: >
       An unofficial NixOS fork with a FreeBSD kernel.
     category: distributions
-  - name: NixNG
-    github_id: nix-community/NixNG
+  - github_id: nix-community/NixNG
     description: >
       A GNU/Linux distribution similar to NixOS, defining difference is a focus
       on containers and lightweightness.
     category: distributions
-  - name: nixos-avf
-    github_id: nix-community/nixos-avf
+  - github_id: nix-community/nixos-avf
     description: >
       NixOS for Android Terminal (Android Virtualization Framework).
     category: distributions
-  - name: nixos-riscv
-    github_id: NickCao/nixos-riscv
+  - github_id: NickCao/nixos-riscv
     description: >
       NixOS for RISC-V architecture.
     category: distributions
-  - name: nixos-rk3588
-    github_id: ryan4yin/nixos-rk3588
+  - github_id: ryan4yin/nixos-rk3588
     description: >
       Minimal NixOS running on RK3588/RK3588s based SBC(Orange Pi 5 Plus, Orange
       Pi 5, Rock 5A, etc)
     category: distributions
-  - name: not-os
-    github_id: cleverca22/not-os
+  - github_id: cleverca22/not-os
     description: >
       An operating system generator, based on NixOS, that outputs a small
       read-only squashfs for a runit-based operating system.
     category: distributions
-  - name: reupnix
-    github_id: tuhhosg/reupnix
+  - github_id: tuhhosg/reupnix
     description: >
       Reconfigurable and Updateable Embedded Systems.
     category: distributions
