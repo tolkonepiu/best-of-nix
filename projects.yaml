@@ -9,81 +9,79 @@ configuration:
   require_license: false
   allowed_licenses:
     - all
-
 categories:
   - category: learning
     title: Learning
-    subtitle: >
+    subtitle: >-
       Tutorials, guides, and educational resources for learning Nix and NixOS
   - category: nix-configurations
     title: Nix Configurations
-    subtitle: >
+    subtitle: >-
       Personal configurations, dotfiles, and NixOS system examples
   - category: discovery
     title: Discovery
-    subtitle: >
+    subtitle: >-
       Tools and services for searching and exploring Nix packages and options
   - category: installation-media
     title: Installation Media
-    subtitle: >
+    subtitle: >-
       Tools for installing, deploying, and setting up NixOS systems
   - category: github-actions
     title: Github Actions
-    subtitle: >
+    subtitle: >-
       GitHub Actions and CI/CD integrations for Nix-based projects
   - category: deployment-tools
     title: Deployment Tools
-    subtitle: >
+    subtitle: >-
       Tools for deploying and managing NixOS systems at scale
   - category: virtualisation
     title: Virtualisation
-    subtitle: >
+    subtitle: >-
       Containers, VMs, and virtualization solutions for NixOS
   - category: command-line-tools
     title: Command-Line Tools
-    subtitle: >
+    subtitle: >-
       CLI utilities and tools for working with Nix and NixOS
   - category: ai-tooling
     title: AI Tooling
-    subtitle: >
+    subtitle: >-
       LLM, AI agent, MCP server, and related AI tooling built with Nix
   - category: development
     title: Development
-    subtitle: >
+    subtitle: >-
       Development environments, tools, and frameworks for Nix
   - category: devops
     title: DevOps
-    subtitle: >
+    subtitle: >-
       CI/CD, automation, and infrastructure management tools
   - category: programming-languages
     title: Programming Languages
-    subtitle: >
+    subtitle: >-
       Language-specific tools and integrations for various programming languages
   - category: nixos-modules
     title: NixOS Modules
-    subtitle: >
+    subtitle: >-
       Reusable NixOS modules for extending system functionality
   - category: theming
     title: Theming
-    subtitle: >
+    subtitle: >-
       Tools and modules for theming, styling, and visual customization
   - category: overlays
     title: Overlays
-    subtitle: >
+    subtitle: >-
       Package collections and overlays for extending Nixpkgs
   - category: security
     title: Security
-    subtitle: >
+    subtitle: >-
       Security tools, secret management, and hardening solutions
   - category: editors-and-ides
     title: Editors and IDEs
-    subtitle: >
+    subtitle: >-
       Editor plugins and IDE integrations for Nix development
   - category: distributions
     title: Distributions
-    subtitle: >
+    subtitle: >-
       Alternative distributions and variants based on Nix or NixOS
-
 projects:
   - github_id: nix-community/awesome-nix
     description: >
