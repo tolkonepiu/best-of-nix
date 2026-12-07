@@ -64,7 +64,7 @@ This curated list contains 720 awesome open-source projects with a total of 350K
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Tutorials, guides, and educational resources for learning Nix and NixOS _
+_Tutorials, guides, and educational resources for learning Nix and NixOS_
 
 <details><summary><b><a href="https://github.com/ryan4yin/nixos-and-flakes-book">ryan4yin/nixos-and-flakes-book</a></b> (🥇21 ·  ⭐ 3.4K) - An unofficial and opinionated NixOS &amp; Flakes book for beginners. <code><a href="https://github.com/ryan4yin/nixos-and-flakes-book/blob/main/LICENSE.md">CC-BY-SA-4.0</a></code></summary>
 
@@ -146,7 +146,7 @@ _Tutorials, guides, and educational resources for learning Nix and NixOS _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Personal configurations, dotfiles, and NixOS system examples _
+_Personal configurations, dotfiles, and NixOS system examples_
 
 <details><summary><b><a href="https://github.com/ryan4yin/nix-config">ryan4yin/nix-config</a></b> (🥇19 ·  ⭐ 2.1K) - Nix config for both desktops(NixOS+macOS) and homelab servers(NixOS). <code><a href="https://github.com/ryan4yin/nix-config/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -204,7 +204,7 @@ _Personal configurations, dotfiles, and NixOS system examples _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Tools and services for searching and exploring Nix packages and options _
+_Tools and services for searching and exploring Nix packages and options_
 
 <details><summary><b><a href="https://github.com/NixOS/nixpkgs">NixOS/nixpkgs</a></b> (🥇23 ·  ⭐ 27K) - Nix Packages collection &amp; NixOS. <code><a href="https://github.com/NixOS/nixpkgs/blob/master/COPYING">MIT</a></code></summary>
 
@@ -274,7 +274,7 @@ _Tools and services for searching and exploring Nix packages and options _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Tools for installing, deploying, and setting up NixOS systems _
+_Tools for installing, deploying, and setting up NixOS systems_
 
 <details><summary><b><a href="https://github.com/DeterminateSystems/nix-installer">DeterminateSystems/nix-installer</a></b> (🥇23 ·  ⭐ 3.7K) - Opinionated alternative to the official Nix install scripts. <code>❗<a href="https://github.com/DeterminateSystems/nix-installer/blob/main/LICENSE">LGPL-2.1</a></code></summary>
 
@@ -363,7 +363,7 @@ _Tools for installing, deploying, and setting up NixOS systems _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_GitHub Actions and CI/CD integrations for Nix-based projects _
+_GitHub Actions and CI/CD integrations for Nix-based projects_
 
 <details><summary><b><a href="https://github.com/nixbuild/nix-quick-install-action">nixbuild/nix-quick-install-action</a></b> (🥇17 ·  ⭐ 170) - GitHub Action for quickly installing Nix. <code><a href="https://github.com/nixbuild/nix-quick-install-action/blob/master/LICENSE">Apache-2.0</a></code></summary>
 
@@ -420,7 +420,7 @@ _GitHub Actions and CI/CD integrations for Nix-based projects _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Tools for deploying and managing NixOS systems at scale _
+_Tools for deploying and managing NixOS systems at scale_
 
 <details><summary><b><a href="https://github.com/zhaofengli/colmena">zhaofengli/colmena</a></b> (🥇19 ·  ⭐ 2.5K) - A simple, stateless NixOS deployment tool modeled after NixOps and morph. <code><a href="https://github.com/nix-community/colmena/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -536,7 +536,7 @@ _Tools for deploying and managing NixOS systems at scale _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Containers, VMs, and virtualization solutions for NixOS _
+_Containers, VMs, and virtualization solutions for NixOS_
 
 <details><summary><b><a href="https://github.com/astro/microvm.nix">astro/microvm.nix</a></b> (🥇19 ·  ⭐ 3.1K) - NixOS-based MicroVMs. <code><a href="https://github.com/microvm-nix/microvm.nix/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -627,7 +627,7 @@ _Containers, VMs, and virtualization solutions for NixOS _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_CLI utilities and tools for working with Nix and NixOS _
+_CLI utilities and tools for working with Nix and NixOS_
 
 <details><summary><b><a href="https://github.com/NixOS/patchelf">NixOS/patchelf</a></b> (🥇24 ·  ⭐ 4.3K) - A small utility to modify the dynamic linker and RPATH of ELF executables. <code>❗<a href="https://github.com/NixOS/patchelf/blob/master/COPYING">GPL-3.0</a></code></summary>
 
@@ -963,7 +963,7 @@ _CLI utilities and tools for working with Nix and NixOS _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_LLM, AI agent, MCP server, and related AI tooling built with Nix _
+_LLM, AI agent, MCP server, and related AI tooling built with Nix_
 
 <details><summary><b><a href="https://github.com/utensils/mcp-nixos">utensils/mcp-nixos</a></b> (🥇23 ·  ⭐ 900) - An MCP server that provides AI assistants with accurate information about NixOS packages, options, Home Manager, and.. <code><a href="https://github.com/utensils/mcp-nixos/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -1005,7 +1005,7 @@ _LLM, AI agent, MCP server, and related AI tooling built with Nix _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Development environments, tools, and frameworks for Nix _
+_Development environments, tools, and frameworks for Nix_
 
 <details><summary><b><a href="https://github.com/jetify-com/devbox">jetify-com/devbox</a></b> (🥇26 ·  ⭐ 13K) - Instant, portable, and predictable development environments. <code><a href="https://github.com/jetify-com/devbox/blob/main/LICENSE">Apache-2.0</a></code></summary>
 
@@ -1459,7 +1459,7 @@ _Development environments, tools, and frameworks for Nix _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_CI/CD, automation, and infrastructure management tools _
+_CI/CD, automation, and infrastructure management tools_
 
 <details><summary><b><a href="https://github.com/arnarg/nixidy">arnarg/nixidy</a></b> (🥇16 ·  ⭐ 420) - Kubernetes GitOps with Nix and Argo CD. <code><a href="https://github.com/arnarg/nixidy/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -1588,7 +1588,7 @@ _CI/CD, automation, and infrastructure management tools _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Language-specific tools and integrations for various programming languages _
+_Language-specific tools and integrations for various programming languages_
 
 <details><summary><b><a href="https://github.com/tweag/nickel">tweag/nickel</a></b> (🥇23 ·  ⭐ 3K) - Better configuration for less. <code><a href="https://github.com/nickel-lang/nickel/blob/master/LICENSE">MIT</a></code></summary>
 
@@ -1812,7 +1812,7 @@ _Language-specific tools and integrations for various programming languages _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Reusable NixOS modules for extending system functionality _
+_Reusable NixOS modules for extending system functionality_
 
 <details><summary><b><a href="https://github.com/nix-community/home-manager">nix-community/home-manager</a></b> (🥇21 ·  ⭐ 11K) - Manage your user configuration just like NixOS. <code><a href="https://github.com/nix-community/home-manager/blob/master/LICENSE">MIT</a></code></summary>
 
@@ -2033,7 +2033,7 @@ _Reusable NixOS modules for extending system functionality _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Tools and modules for theming, styling, and visual customization _
+_Tools and modules for theming, styling, and visual customization_
 
 <details><summary><b><a href="https://github.com/nix-community/stylix">nix-community/stylix</a></b> (🥇19 ·  ⭐ 2.5K) - System-wide colorscheming and typography for NixOS. <code><a href="https://github.com/nix-community/stylix/blob/master/LICENSE">MIT</a></code></summary>
 
@@ -2097,7 +2097,7 @@ _Tools and modules for theming, styling, and visual customization _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Package collections and overlays for extending Nixpkgs _
+_Package collections and overlays for extending Nixpkgs_
 
 <details><summary><b><a href="https://github.com/nix-community/NUR">nix-community/NUR</a></b> (🥇18 ·  ⭐ 2K) - Nix User Repositories. <code><a href="https://github.com/nix-community/NUR/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -2199,7 +2199,7 @@ _Package collections and overlays for extending Nixpkgs _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Security tools, secret management, and hardening solutions _
+_Security tools, secret management, and hardening solutions_
 
 <details><summary><b><a href="https://github.com/ryantm/agenix">ryantm/agenix</a></b> (🥇19 ·  ⭐ 2.6K) - age-encrypted secrets for NixOS and Home manager. <code>❗<a href="https://github.com/ryantm/agenix/blob/main/LICENSE">CC0-1.0</a></code></summary>
 
@@ -2301,7 +2301,7 @@ _Security tools, secret management, and hardening solutions _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Editor plugins and IDE integrations for Nix development _
+_Editor plugins and IDE integrations for Nix development_
 
 <details><summary><b><a href="https://github.com/nix-community/nixvim">nix-community/nixvim</a></b> (🥇19 ·  ⭐ 3K) - A NeoVim distribution built with Nix modules and Nixpkgs. <code><a href="https://github.com/nix-community/nixvim/blob/main/LICENSE">MIT</a></code></summary>
 
@@ -2374,7 +2374,7 @@ _Editor plugins and IDE integrations for Nix development _
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
-_Alternative distributions and variants based on Nix or NixOS _
+_Alternative distributions and variants based on Nix or NixOS_
 
 <details><summary><b><a href="https://github.com/mobile-nixos/mobile-nixos">mobile-nixos/mobile-nixos</a></b> (🥇18 ·  ⭐ 1.4K) - NixOS for mobile devices like phones. <code><a href="https://github.com/mobile-nixos/mobile-nixos/blob/development/LICENSE">MIT</a></code></summary>
 
