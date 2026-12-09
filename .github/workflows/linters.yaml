@@ -17,7 +17,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run yamllint
-        uses: reviewdog/action-yamllint@020fba38ce9fed550c704d933aeeb7d6360f7d47 # v1.26.0
+        uses: reviewdog/action-yamllint@b2c5cf322ce44e2ef076279842f3feb41ae92a70 # v1.26.1
         with:
           yamllint_flags: projects.yaml
           reporter: github-pr-review
