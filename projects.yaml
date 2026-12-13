@@ -2775,6 +2775,10 @@ projects:
     description: >-
       Gaming packages and modules for NixOS.
     category: overlays
+  - github_id: tolkonepiu/nix-emulators
+    description: >-
+      Emulator packages for Linux and macOS, with Home Manager modules.
+    category: overlays
   - github_id: lasandell/nixpkgs-radio
     description: >-
       Nix packages for amateur radio and software-defined radio.
